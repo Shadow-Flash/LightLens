@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lightlens"
+version = "0.1.0"
+description = "An agent which figures out surrounding environment and provides insights to the user."
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "vision-agents[gemini,getstream,openai,ultralytics]>=0.3.6",
+    "timm",
+]
+
+[tool.setuptools]
+packages = ["processors", "routes"]
+py-modules = ["main", "app", "config", "agent", "ws_manager"]
